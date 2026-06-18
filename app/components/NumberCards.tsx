@@ -1,0 +1,50 @@
+// components/NumberCard.tsx
+import { motion } from "framer-motion";
+import { Volume2 } from "lucide-react";
+
+interface NumberItem {
+  num: number;
+  text: string;
+  pronunciation: string;
+}
+
+interface NumberCardProps {
+  item: NumberItem;
+  index: number;
+  speak: (text: string) => void;
+}
+
+const NumberCard: React.FC<NumberCardProps> = ({ item, index, speak }) => {
+  return (
+    <motion.div
+      initial={{ opacity: 0, x: -30 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{
+        delay: index * 0.05,
+      }}
+      className="bg-white/10 backdrop-blur-xl border border-indigo-500/10 rounded-2xl p-4 hover:bg-white/10 transition-all"
+    >
+      <div className="flex items-center justify-between">
+        <div className="flex gap-4">
+          <span className="text-2xl text-indigo-950/40 font-mono w-8">
+            {item.num}
+          </span>
+
+          <div>
+            <p className="text-lg text-indigo-950">{item.text}</p>
+            <p className="text-xs text-indigo-950/50">{item.pronunciation}</p>
+          </div>
+        </div>
+
+        <button
+          onClick={() => speak(item.text)}
+          className="ml-36 p-2 rounded-xl hover:bg-indigo-950/10 transition-colors"
+        >
+          <Volume2 className="w-4 h-4 text-indigo-950/70" />
+        </button>
+      </div>
+    </motion.div>
+  );
+};
+
+export default NumberCard;
