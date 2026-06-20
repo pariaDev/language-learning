@@ -1,0 +1,406 @@
+[
+  {
+    "number": 0,
+    "text": "zero"
+  },
+  {
+    "number": 1,
+    "text": "uno"
+  },
+  {
+    "number": 2,
+    "text": "due"
+  },
+  {
+    "number": 3,
+    "text": "tre"
+  },
+  {
+    "number": 4,
+    "text": "quattro"
+  },
+  {
+    "number": 5,
+    "text": "cinque"
+  },
+  {
+    "number": 6,
+    "text": "sei"
+  },
+  {
+    "number": 7,
+    "text": "sette"
+  },
+  {
+    "number": 8,
+    "text": "otto"
+  },
+  {
+    "number": 9,
+    "text": "nove"
+  },
+  {
+    "number": 10,
+    "text": "dieci"
+  },
+  {
+    "number": 11,
+    "text": "undici"
+  },
+  {
+    "number": 12,
+    "text": "dodici"
+  },
+  {
+    "number": 13,
+    "text": "tredici"
+  },
+  {
+    "number": 14,
+    "text": "quattordici"
+  },
+  {
+    "number": 15,
+    "text": "quindici"
+  },
+  {
+    "number": 16,
+    "text": "sedici"
+  },
+  {
+    "number": 17,
+    "text": "diciassette"
+  },
+  {
+    "number": 18,
+    "text": "diciotto"
+  },
+  {
+    "number": 19,
+    "text": "diciannove"
+  },
+  {
+    "number": 20,
+    "text": "venti"
+  },
+  {
+    "number": 21,
+    "text": "ventuno"
+  },
+  {
+    "number": 22,
+    "text": "ventidue"
+  },
+  {
+    "number": 23,
+    "text": "ventitré"
+  },
+  {
+    "number": 24,
+    "text": "ventiquattro"
+  },
+  {
+    "number": 25,
+    "text": "venticinque"
+  },
+  {
+    "number": 26,
+    "text": "ventisei"
+  },
+  {
+    "number": 27,
+    "text": "ventisette"
+  },
+  {
+    "number": 28,
+    "text": "ventotto"
+  },
+  {
+    "number": 29,
+    "text": "ventinove"
+  },
+  {
+    "number": 30,
+    "text": "trenta"
+  },
+  {
+    "number": 31,
+    "text": "trentuno"
+  },
+  {
+    "number": 32,
+    "text": "trentadue"
+  },
+  {
+    "number": 33,
+    "text": "trentatré"
+  },
+  {
+    "number": 34,
+    "text": "trentaquattro"
+  },
+  {
+    "number": 35,
+    "text": "trentacinque"
+  },
+  {
+    "number": 36,
+    "text": "trentasei"
+  },
+  {
+    "number": 37,
+    "text": "trentasette"
+  },
+  {
+    "number": 38,
+    "text": "trentotto"
+  },
+  {
+    "number": 39,
+    "text": "trentanove"
+  },
+  {
+    "number": 40,
+    "text": "quaranta"
+  },
+  {
+    "number": 41,
+    "text": "quarantuno"
+  },
+  {
+    "number": 42,
+    "text": "quarantadue"
+  },
+  {
+    "number": 43,
+    "text": "quarantatré"
+  },
+  {
+    "number": 44,
+    "text": "quarantaquattro"
+  },
+  {
+    "number": 45,
+    "text": "quarantacinque"
+  },
+  {
+    "number": 46,
+    "text": "quarantasei"
+  },
+  {
+    "number": 47,
+    "text": "quarantasette"
+  },
+  {
+    "number": 48,
+    "text": "quarantotto"
+  },
+  {
+    "number": 49,
+    "text": "quarantanove"
+  },
+  {
+    "number": 50,
+    "text": "cinquanta"
+  },
+  {
+    "number": 51,
+    "text": "cinquantuno"
+  },
+  {
+    "number": 52,
+    "text": "cinquantadue"
+  },
+  {
+    "number": 53,
+    "text": "cinquantatré"
+  },
+  {
+    "number": 54,
+    "text": "cinquantaquattro"
+  },
+  {
+    "number": 55,
+    "text": "cinquantacinque"
+  },
+  {
+    "number": 56,
+    "text": "cinquantasei"
+  },
+  {
+    "number": 57,
+    "text": "cinquantasette"
+  },
+  {
+    "number": 58,
+    "text": "cinquantotto"
+  },
+  {
+    "number": 59,
+    "text": "cinquantanove"
+  },
+  {
+    "number": 60,
+    "text": "sessanta"
+  },
+  {
+    "number": 61,
+    "text": "sessantuno"
+  },
+  {
+    "number": 62,
+    "text": "sessantadue"
+  },
+  {
+    "number": 63,
+    "text": "sessantatré"
+  },
+  {
+    "number": 64,
+    "text": "sessantaquattro"
+  },
+  {
+    "number": 65,
+    "text": "sessantacinque"
+  },
+  {
+    "number": 66,
+    "text": "sessantasei"
+  },
+  {
+    "number": 67,
+    "text": "sessantasette"
+  },
+  {
+    "number": 68,
+    "text": "sessantotto"
+  },
+  {
+    "number": 69,
+    "text": "sessantanove"
+  },
+  {
+    "number": 70,
+    "text": "settanta"
+  },
+  {
+    "number": 71,
+    "text": "settantuno"
+  },
+  {
+    "number": 72,
+    "text": "settantadue"
+  },
+  {
+    "number": 73,
+    "text": "settantatré"
+  },
+  {
+    "number": 74,
+    "text": "settantaquattro"
+  },
+  {
+    "number": 75,
+    "text": "settantacinque"
+  },
+  {
+    "number": 76,
+    "text": "settantasei"
+  },
+  {
+    "number": 77,
+    "text": "settantasette"
+  },
+  {
+    "number": 78,
+    "text": "settantotto"
+  },
+  {
+    "number": 79,
+    "text": "settantanove"
+  },
+  {
+    "number": 80,
+    "text": "ottanta"
+  },
+  {
+    "number": 81,
+    "text": "ottantuno"
+  },
+  {
+    "number": 82,
+    "text": "ottantadue"
+  },
+  {
+    "number": 83,
+    "text": "ottantatré"
+  },
+  {
+    "number": 84,
+    "text": "ottantaquattro"
+  },
+  {
+    "number": 85,
+    "text": "ottantacinque"
+  },
+  {
+    "number": 86,
+    "text": "ottantasei"
+  },
+  {
+    "number": 87,
+    "text": "ottantasette"
+  },
+  {
+    "number": 88,
+    "text": "ottantotto"
+  },
+  {
+    "number": 89,
+    "text": "ottantanove"
+  },
+  {
+    "number": 90,
+    "text": "novanta"
+  },
+  {
+    "number": 91,
+    "text": "novantuno"
+  },
+  {
+    "number": 92,
+    "text": "novantadue"
+  },
+  {
+    "number": 93,
+    "text": "novantatré"
+  },
+  {
+    "number": 94,
+    "text": "novantaquattro"
+  },
+  {
+    "number": 95,
+    "text": "novantacinque"
+  },
+  {
+    "number": 96,
+    "text": "novantasei"
+  },
+  {
+    "number": 97,
+    "text": "novantasette"
+  },
+  {
+    "number": 98,
+    "text": "novantotto"
+  },
+  {
+    "number": 99,
+    "text": "novantanove"
+  },
+  {
+    "number": 100,
+    "text": "cento"
+  }
+]
