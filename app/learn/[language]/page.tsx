@@ -117,12 +117,12 @@ export default function LanguagePage() {
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mb-12 flex flex-row justify-between"
+          className="mb-12 flex flex-col md:flex-row justify-between"
         >
           {/* title on left */}
           <div>
-            <h1 className="text-6xl font-black text-indigo-950">
-              Learn Numbers in <br />
+            <h1 className="text-5xl md:text-6xl font-black text-indigo-950">
+              Learn Numbers in <br className="hidden md:block" />
               {displayLanguage}
             </h1>
 
@@ -131,12 +131,12 @@ export default function LanguagePage() {
             </p>
           </div>
 
-          {/* search input on right */}
+          {/* search input on right (desktop) or beneath(mobile)*/}
           <motion.div
             initial={{ opacity: 0, x: 25 }}
             animate={{ opacity: 1, x: 0 }}
           >
-            <div className="flex flex-row gap-10 rounded-3xl border border-white/10 bg-linear-to-br from-indigo-500/40 to-fuchsia-500/30 backdrop-blur-xl p-8">
+            <div className="mt-8 flex flex-row gap-10 rounded-3xl border border-white/10 bg-linear-to-br from-indigo-500/40 to-fuchsia-500/30 backdrop-blur-xl p-8">
               <div>
                 <h2 className="text-3xl font-bold text-white/80 mb-6">
                   Number Lookup
@@ -202,7 +202,7 @@ export default function LanguagePage() {
           </motion.div>
         </motion.div>
 
-        {/* /////////////////////////////////// */}
+        {/* ------------------ number sections ------------------------- */}
         <div className="space-y-12">
           {sections.map((section) => (
             <section key={section.title}>
@@ -210,7 +210,7 @@ export default function LanguagePage() {
                 {section.title}
               </h2>
 
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
                 {section.items.map((item, index) => (
                   <NumberCard
                     key={item.number}
