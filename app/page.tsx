@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { LanguageCard } from "./components/LanguageCard";
 import { MouseFollowingEyes } from "./components/MouseFollowing";
 
@@ -9,22 +10,18 @@ const languages = [
     emoji: "🇮🇹",
     href: "/learn/italian",
     icon: "🍝",
-
-    delay: "0s",
   },
   {
     name: "French",
     emoji: "🇫🇷",
     href: "/learn/french",
-    icon: "🍝",
-
-    delay: "1s",
+    icon: "🥐",
   },
   {
     name: "Spanish",
     emoji: "🇪🇸",
     href: "/learn/spanish",
-    icon: "🍝",
+    icon: "💃🏻",
 
     delay: "2s",
   },
@@ -32,27 +29,41 @@ const languages = [
     name: "German",
     emoji: "🇩🇪",
     href: "/learn/german",
-    icon: "🍝",
+    icon: "🍺",
   },
   {
     name: "Turkish",
     emoji: "🇹🇷",
     href: "/learn/turkish",
-    icon: "🍝",
-
-    delay: "1.5s",
+    icon: "🕌",
   },
   {
-    name: "English",
-    emoji: "🇬🇧",
-    href: "/learn/english",
+    name: "Farsi",
+    emoji: "fa",
+    href: "/learn/farsi",
     icon: "🍝",
-
-    delay: "2.5s",
   },
 ];
 
 export default function HomePage() {
+  // useEffect(() => {
+  //   const loadVoices = () => {
+  //     const voices = window.speechSynthesis.getVoices();
+
+  //     voices.forEach((voice) => {
+  //       console.log(voice.name, voice.lang);
+  //     });
+  //   };
+
+  //   loadVoices();
+
+  //   window.speechSynthesis.onvoiceschanged = loadVoices;
+
+  //   return () => {
+  //     window.speechSynthesis.onvoiceschanged = null;
+  //   };
+  // }, []);
+
   return (
     <main className="min-h-screen overflow-hidden bg-[#f8fafc] relative">
       {/* background blobs */}

@@ -1,0 +1,406 @@
+[
+  {
+    "number": 0,
+    "text": "sıfır"
+  },
+  {
+    "number": 1,
+    "text": "bir"
+  },
+  {
+    "number": 2,
+    "text": "iki"
+  },
+  {
+    "number": 3,
+    "text": "üç"
+  },
+  {
+    "number": 4,
+    "text": "dört"
+  },
+  {
+    "number": 5,
+    "text": "beş"
+  },
+  {
+    "number": 6,
+    "text": "altı"
+  },
+  {
+    "number": 7,
+    "text": "yedi"
+  },
+  {
+    "number": 8,
+    "text": "sekiz"
+  },
+  {
+    "number": 9,
+    "text": "dokuz"
+  },
+  {
+    "number": 10,
+    "text": "on"
+  },
+  {
+    "number": 11,
+    "text": "onbir"
+  },
+  {
+    "number": 12,
+    "text": "oniki"
+  },
+  {
+    "number": 13,
+    "text": "onüç"
+  },
+  {
+    "number": 14,
+    "text": "ondört"
+  },
+  {
+    "number": 15,
+    "text": "onbeş"
+  },
+  {
+    "number": 16,
+    "text": "onaltı"
+  },
+  {
+    "number": 17,
+    "text": "onyedi"
+  },
+  {
+    "number": 18,
+    "text": "onsekiz"
+  },
+  {
+    "number": 19,
+    "text": "ondokuz"
+  },
+  {
+    "number": 20,
+    "text": "yirmi"
+  },
+  {
+    "number": 21,
+    "text": "yirmibir"
+  },
+  {
+    "number": 22,
+    "text": "yirmiiki"
+  },
+  {
+    "number": 23,
+    "text": "yirmiüç"
+  },
+  {
+    "number": 24,
+    "text": "yirmidört"
+  },
+  {
+    "number": 25,
+    "text": "yirmibeş"
+  },
+  {
+    "number": 26,
+    "text": "yirmialtı"
+  },
+  {
+    "number": 27,
+    "text": "yirmiyedi"
+  },
+  {
+    "number": 28,
+    "text": "yirmisekiz"
+  },
+  {
+    "number": 29,
+    "text": "yirmidokuz"
+  },
+  {
+    "number": 30,
+    "text": "otuz"
+  },
+  {
+    "number": 31,
+    "text": "otuzbir"
+  },
+  {
+    "number": 32,
+    "text": "otuziki"
+  },
+  {
+    "number": 33,
+    "text": "otuzüç"
+  },
+  {
+    "number": 34,
+    "text": "otuzdört"
+  },
+  {
+    "number": 35,
+    "text": "otuzbeş"
+  },
+  {
+    "number": 36,
+    "text": "otuzaltı"
+  },
+  {
+    "number": 37,
+    "text": "otuzyedi"
+  },
+  {
+    "number": 38,
+    "text": "otuzsekiz"
+  },
+  {
+    "number": 39,
+    "text": "otuzdokuz"
+  },
+  {
+    "number": 40,
+    "text": "kırk"
+  },
+  {
+    "number": 41,
+    "text": "kırkbir"
+  },
+  {
+    "number": 42,
+    "text": "kırkiki"
+  },
+  {
+    "number": 43,
+    "text": "kırküç"
+  },
+  {
+    "number": 44,
+    "text": "kırkdört"
+  },
+  {
+    "number": 45,
+    "text": "kırkbeş"
+  },
+  {
+    "number": 46,
+    "text": "kırkaltı"
+  },
+  {
+    "number": 47,
+    "text": "kırkyedi"
+  },
+  {
+    "number": 48,
+    "text": "kırksekiz"
+  },
+  {
+    "number": 49,
+    "text": "kırkdokuz"
+  },
+  {
+    "number": 50,
+    "text": "elli"
+  },
+  {
+    "number": 51,
+    "text": "ellibir"
+  },
+  {
+    "number": 52,
+    "text": "elliiki"
+  },
+  {
+    "number": 53,
+    "text": "elliüç"
+  },
+  {
+    "number": 54,
+    "text": "ellidört"
+  },
+  {
+    "number": 55,
+    "text": "ellibeş"
+  },
+  {
+    "number": 56,
+    "text": "ellialtı"
+  },
+  {
+    "number": 57,
+    "text": "elliyedi"
+  },
+  {
+    "number": 58,
+    "text": "ellisekiz"
+  },
+  {
+    "number": 59,
+    "text": "ellidokuz"
+  },
+  {
+    "number": 60,
+    "text": "altmış"
+  },
+  {
+    "number": 61,
+    "text": "altmışbir"
+  },
+  {
+    "number": 62,
+    "text": "altmışiki"
+  },
+  {
+    "number": 63,
+    "text": "altmışüç"
+  },
+  {
+    "number": 64,
+    "text": "altmışdört"
+  },
+  {
+    "number": 65,
+    "text": "altmışbeş"
+  },
+  {
+    "number": 66,
+    "text": "altmışaltı"
+  },
+  {
+    "number": 67,
+    "text": "altmışyedi"
+  },
+  {
+    "number": 68,
+    "text": "altmışsekiz"
+  },
+  {
+    "number": 69,
+    "text": "altmışdokuz"
+  },
+  {
+    "number": 70,
+    "text": "yetmiş"
+  },
+  {
+    "number": 71,
+    "text": "yetmişbir"
+  },
+  {
+    "number": 72,
+    "text": "yetmişiki"
+  },
+  {
+    "number": 73,
+    "text": "yetmişüç"
+  },
+  {
+    "number": 74,
+    "text": "yetmişdört"
+  },
+  {
+    "number": 75,
+    "text": "yetmişbeş"
+  },
+  {
+    "number": 76,
+    "text": "yetmişaltı"
+  },
+  {
+    "number": 77,
+    "text": "yetmişyedi"
+  },
+  {
+    "number": 78,
+    "text": "yetmişsekiz"
+  },
+  {
+    "number": 79,
+    "text": "yetmişdokuz"
+  },
+  {
+    "number": 80,
+    "text": "seksen"
+  },
+  {
+    "number": 81,
+    "text": "seksenbir"
+  },
+  {
+    "number": 82,
+    "text": "sekseniki"
+  },
+  {
+    "number": 83,
+    "text": "seksenüç"
+  },
+  {
+    "number": 84,
+    "text": "seksendört"
+  },
+  {
+    "number": 85,
+    "text": "seksenbeş"
+  },
+  {
+    "number": 86,
+    "text": "seksenaltı"
+  },
+  {
+    "number": 87,
+    "text": "seksenyedi"
+  },
+  {
+    "number": 88,
+    "text": "seksensekiz"
+  },
+  {
+    "number": 89,
+    "text": "seksendokuz"
+  },
+  {
+    "number": 90,
+    "text": "doksan"
+  },
+  {
+    "number": 91,
+    "text": "doksanbir"
+  },
+  {
+    "number": 92,
+    "text": "doksaniki"
+  },
+  {
+    "number": 93,
+    "text": "doksanüç"
+  },
+  {
+    "number": 94,
+    "text": "doksandört"
+  },
+  {
+    "number": 95,
+    "text": "doksanbeş"
+  },
+  {
+    "number": 96,
+    "text": "doksanaltı"
+  },
+  {
+    "number": 97,
+    "text": "doksanyedi"
+  },
+  {
+    "number": 98,
+    "text": "doksansekiz"
+  },
+  {
+    "number": 99,
+    "text": "doksandokuz"
+  },
+  {
+    "number": 100,
+    "text": "yüz"
+  }
+]

@@ -3,6 +3,8 @@ import italian from "../../data/italian.json";
 import french from "../../data/french.json";
 import german from "../../data/german.json";
 import spanish from "../../data/spanish.json";
+import farsi from "../../data/farsi.json";
+import turkish from "../../data/turkish.json";
 
 import { useState } from "react";
 import { useParams } from "next/navigation";
@@ -27,6 +29,8 @@ export default function LanguagePage() {
     german,
     spanish,
     french,
+    turkish,
+    farsi,
     // spanish: [
     //   { num: 0, text: "cero", pronunciation: "SEH-roh" },
     //   { num: 1, text: "uno", pronunciation: "OO-noh" },
@@ -48,6 +52,7 @@ export default function LanguagePage() {
   const numbers = languageData[language];
   const displayLanguage = language.charAt(0).toUpperCase() + language.slice(1);
 
+  // divide numbers into sections
   const sections = [
     {
       title: "Basics (0-10)",
@@ -77,9 +82,14 @@ export default function LanguagePage() {
     const utterance = new SpeechSynthesisUtterance(text);
 
     const langCode =
-      { italian: "it-IT", french: "fr-FR", german: "de-DE", spanish: "es-ES" }[
-        language
-      ] || "en-US";
+      {
+        italian: "it-IT",
+        french: "fr-FR",
+        german: "de-DE",
+        spanish: "es-ES",
+        farsi: "fa-IR",
+        turkish: "tr-TR",
+      }[language] || "en-US";
 
     utterance.lang = langCode;
 
