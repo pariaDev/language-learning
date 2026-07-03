@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect } from "react";
-import { LanguageCard } from "./components/LanguageCard";
-import { MouseFollowingEyes } from "./components/MouseFollowing";
+import { LanguageCard } from "../components/LanguageCard";
+import { MouseFollowingEyes } from "../components/MouseFollowing";
+import { useState } from "react";
+import Navbar from "../components/Navbar";
 
 const languages = [
   {
@@ -46,6 +48,7 @@ const languages = [
 ];
 
 export default function HomePage() {
+  // che voice haii nasb hast ro mororgar
   // useEffect(() => {
   //   const loadVoices = () => {
   //     const voices = window.speechSynthesis.getVoices();
@@ -64,23 +67,11 @@ export default function HomePage() {
   //   };
   // }, []);
 
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   return (
-    <main className="min-h-screen overflow-hidden bg-[#f8fafc] relative">
-      {/* background blobs */}
-      <div className="absolute top-20 left-20 h-80 w-80 rounded-full bg-violet-200/50 blur-[120px]" />
-      <div className="absolute bottom-20 right-20 h-80 w-80 rounded-full bg-indigo-200/50 blur-[120px]" />
-      <div className="absolute top-1/2 left-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-sky-100/60 blur-[100px]" />
-
-      {/* navbar */}
-      <nav className="max-w-7xl mx-auto px-8 py-8 flex items-center justify-between">
-        <h2 className="font-black text-2xl text-slate-900">Linguo</h2>
-
-        <div className="flex gap-8 text-slate-600">
-          <button>Home</button>
-          <button>Languages</button>
-          <button>About</button>
-        </div>
-      </nav>
+    <main className="min-h-screen overflow-hidden relative">
+      {/* Navbar */}
 
       {/* hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[85vh] flex items-center">

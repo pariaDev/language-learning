@@ -22,7 +22,7 @@ const NumberCard: React.FC<NumberCardProps> = ({ item, index, speak }) => {
       transition={{
         delay: index * 0.05,
       }}
-      className="bg-white/10 backdrop-blur-xl border border-indigo-500/10 rounded-2xl py-2 px-4 hover:bg-white/10 transition-all"
+      className="bg-white/10 backdrop-blur-xl border border-indigo-500/10 rounded-2xl py-2 px-4 hover:ring-2 ring-violet-400  transition-all"
     >
       <div className="flex items-center justify-between">
         <div className="flex gap-4">

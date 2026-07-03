@@ -1,18 +1,18 @@
 "use client";
-import italian from "../../data/italian.json";
-import french from "../../data/french.json";
-import german from "../../data/german.json";
-import spanish from "../../data/spanish.json";
-import farsi from "../../data/farsi.json";
-import turkish from "../../data/turkish.json";
+import italian from "@/src/data/italian.json";
+import french from "@/src/data/french.json";
+import german from "@/src/data/german.json";
+import spanish from "@/src/data/spanish.json";
+import farsi from "@/src/data/farsi.json";
+import turkish from "@/src/data/turkish.json";
 
 import { useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import { Volume2 } from "lucide-react";
 import { motion } from "motion/react";
-import NumberCard from "@/app/components/NumberCards";
-import NumberData from "@/app/components/NumberCards";
+import NumberCard from "@/src/components/NumberCards";
+import NumberData from "@/src/components/NumberCards";
 
 interface NumberData {
   number: number;
@@ -114,7 +114,7 @@ export default function LanguagePage() {
   }
 
   return (
-    <main className="min-h-screen bg-linear-to-br from-violet-100 to-sky-100 p-8">
+    <main className="min-h-screen  p-8">
       <div className="max-w-6xl mx-auto">
         {/* back to home btn */}
         <Link
@@ -145,68 +145,121 @@ export default function LanguagePage() {
           <motion.div
             initial={{ opacity: 0, x: 25 }}
             animate={{ opacity: 1, x: 0 }}
+            className="mt-10 md:mt-0"
           >
-            <div className="mt-8 flex flex-row gap-10 rounded-3xl border border-white/10 bg-linear-to-br from-indigo-500/40 to-fuchsia-500/30 backdrop-blur-xl p-8">
-              <div>
-                <h2 className="text-3xl font-bold text-white/80 mb-6">
+            <div
+              className="
+      w-full md:w-[420px]
+      rounded-[32px]
+      border border-white/40
+      bg-white/40
+      backdrop-blur-2xl
+      shadow-xl shadow-violet-100/50
+      p-6
+    "
+            >
+              {/* Header */}
+
+              <div className="mb-6">
+                <h2 className="text-2xl font-bold text-indigo-950">
                   Number Lookup
                 </h2>
 
+                <p className="mt-1 text-sm text-indigo-950/60">
+                  Type any number from 0 to 100
+                </p>
+              </div>
+
+              {/* Input */}
+
+              <div className="relative">
                 <input
                   type="number"
                   min="0"
-                  max="10"
+                  max="100"
                   value={inputNumber}
                   onChange={(e) => handleInputChange(e.target.value)}
-                  placeholder="Enter a number (0-10)"
-                  className="w-full rounded-2xl bg-white/10 border border-white/20 px-5 py-4 text-white placeholder:text-indigo-900/40 outline-none focus:border-violet-400"
+                  placeholder="e.g. 42"
+                  className="
+          w-full
+          rounded-2xl
+          border border-white/50
+          bg-white/70
+          px-5 py-4
+          text-lg
+          text-indigo-950
+          placeholder:text-indigo-400
+          outline-none
+          transition-all
+          focus:border-violet-400
+          focus:ring-4
+          focus:ring-violet-200/60
+        "
                 />
+
+                <div className="absolute right-5 top-1/2 -translate-y-1/2 text-2xl">
+                  🔍
+                </div>
               </div>
 
-              {/* open a card when a numbeer was searched */}
+              {/* Result */}
+
               {selectedNumber && (
                 <motion.div
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  className="rounded-2xl bg-white/5 border border-white/10 p-4 pt-2"
+                  initial={{ opacity: 0, y: 15 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="
+          mt-6
+          rounded-3xl
+          bg-gradient-to-br
+          from-violet-500
+          to-fuchsia-500
+          p-6
+          text-white
+          shadow-lg
+        "
                 >
-                  <div className="flex justify-between items-start">
-                    <h3 className="text-7xl  font-black text-white">
-                      {selectedNumber.number}
-                    </h3>
+                  <div className="flex items-start justify-between">
+                    <div>
+                      <p className="text-white/70 text-sm">Number</p>
+
+                      <h3 className="text-6xl font-black">
+                        {selectedNumber.number}
+                      </h3>
+                    </div>
 
                     <button
                       onClick={() => speak(selectedNumber.text)}
-                      className="p-3 ml-8 mt-4 rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-500 hover:scale-110 transition-transform"
+                      className="
+              h-14 w-14
+              rounded-full
+              bg-white/20
+              backdrop-blur-lg
+              flex items-center justify-center
+              hover:scale-110
+              transition
+            "
                     >
-                      <Volume2 className="w-5 h-5 text-white" />
+                      <Volume2 className="w-6 h-6 text-white" />
                     </button>
                   </div>
 
-                  <div className="mt-6 space-y-4">
-                    <div>
-                      <p className="text-white/50 text-sm">Translation</p>
+                  <div className="mt-6">
+                    <p className="text-sm text-white/70">Translation</p>
 
-                      <p className="text-3xl text-white">
-                        {selectedNumber.text}
-                      </p>
-                    </div>
-
-                    <div>
-                      <p className="text-white/50 text-sm">Pronunciation</p>
-
-                      {/* <p className="text-xl text-white/80">
-                        {selectedNumber.pronunciation}
-                      </p> */}
-                    </div>
+                    <p className="text-3xl font-semibold mt-1">
+                      {selectedNumber.text}
+                    </p>
                   </div>
                 </motion.div>
               )}
 
               {inputNumber && !selectedNumber && (
-                <p className="mt-6 text-center text-white/50">
-                  Number not found. Try a value from 0 to 100.
-                </p>
+                <div className="mt-6 rounded-2xl bg-red-50 p-4">
+                  <p className="text-center text-red-500">
+                    Number not found. Try a value between 0 and 100.
+                  </p>
+                </div>
               )}
             </div>
           </motion.div>

@@ -15,10 +15,10 @@ export function LanguageCard({ name, emoji, icon, href }: LanguageCardProps) {
       href={href}
       className=" bg-linear-to-br om-violet-100 -sky-100 group relative overflow-hidden rounded-3xl 
       border border-white/70 backdrop-blur-xl shadow-lg 
-      hover:shadow-2xl hover:scale-105 transition-all duration-300 p-5
+      hover:shadow-2xl hover:ring-2 ring-violet-400/40 hover:scale-105 transition-all duration-300 p-5
       "
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-violet-100/40 via-sky-100/30 to-pink-100/40 opacity-0 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity" />
 
       <div className="relative flex flex-col items-center gap-2">
         <div className="flex gap-2 items-center">
